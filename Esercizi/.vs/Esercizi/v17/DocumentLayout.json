@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ricca\\source\\repos\\Esercizi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E63E858-4827-43D0-BD21-D29C327547C7}|Esercizi\\Esercizi.vcxproj|C:\\Users\\ricca\\source\\repos\\Esercizi\\Esercizi\\Esercizi.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7E63E858-4827-43D0-BD21-D29C327547C7}|Esercizi\\Esercizi.vcxproj|solutionrelative:Esercizi\\Esercizi.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Esercizi.cpp",
+              "DocumentMoniker": "C:\\Users\\ricca\\source\\repos\\Esercizi\\Esercizi\\Esercizi.cpp",
+              "RelativeDocumentMoniker": "Esercizi\\Esercizi.cpp",
+              "ToolTip": "C:\\Users\\ricca\\source\\repos\\Esercizi\\Esercizi\\Esercizi.cpp",
+              "RelativeToolTip": "Esercizi\\Esercizi.cpp",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-27T11:18:52.168Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
